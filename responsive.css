@@ -1,0 +1,637 @@
+@media (max-width:992px) {
+
+    header .container {
+        padding: 10px 0px;
+        width: 68%;
+        display: flex;
+        /* gap: 50px; */
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .btn1 {
+        padding: 1px 6px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #welcome h1 {
+        font-size: 40px;
+    }
+
+
+    .book {
+        width: 150px;
+        height: 40px;
+
+    }
+
+    .welcome-bottom-post {
+        position: absolute;
+        z-index: 2;
+        transform: translate(50%, -30%);
+        right: 50%;
+
+    }
+
+    .welcome-bottom {
+        width: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 4%;
+
+
+    }
+
+    .welcome-inp {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        margin: 1%;
+
+
+        input {
+            width: 80%;
+            padding: 2%;
+
+
+        }
+
+        select {
+            width: 80%;
+            padding: 2%;
+        }
+
+        button {
+            margin-right: 60%;
+            width: 17%;
+            font-size: 14px;
+
+        }
+    }
+
+    #about {
+        width: 70%;
+        display: flex;
+        gap: 60px;
+        flex-direction: column;
+        padding-top: 10%;
+    }
+
+    .about-left img {
+        width: 100%;
+    }
+
+    .about-right {
+        width: 90%;
+    }
+
+    .menu-top {
+        width: 50%;
+        text-align: center;
+    }
+
+    .cards {
+        width: 80%;
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .all-cards {
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        z-index: 2;
+        transform: translate(50%, 42%);
+        right: 50%;
+    }
+
+    .all-cards-top {
+
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .all-cards-bottom {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .card-writ-img {
+        width: 100%;
+    }
+
+    .card-img {
+        height: 80vh;
+        background-position: cover;
+    }
+
+    .nthchild2 {
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    .all-cards-bottom .nthchild3 {
+        display: flex;
+        flex-direction: row;
+    }
+
+    #guestsay {
+        margin-top: 100%;
+        h1{
+            width: 40%;
+            margin: 0 auto;
+        }
+
+    }
+
+    .swip5 {
+        margin-top: 50%;
+        
+               height: 100%;
+        width: 100%;
+        
+       
+        img {
+            width: 70px;
+            height: 70px;
+            transform: translateY(-95%);
+
+        }
+    }
+
+    .swipwri5 {
+
+        p,
+        h4,
+        h6 {
+            width: 70%;
+            font-size: 12px;
+        }
+
+    }
+
+    .iler5 i {
+        margin-top: 50%;
+        width: 85%;
+        font-size: 10px;
+
+    }
+
+
+
+
+    #blog {
+        padding-bottom: 10%;
+    }
+
+    .instagram-top {
+        width: 15%;
+    }
+
+    .footconta {
+        width: 70%;
+    }
+
+    .end4-email {
+        width: 150px;
+        height: 50px;
+
+        i {
+            display: none;
+        }
+    }
+}
+
+
+
+@media (max-width:768px) {
+    .welcome-inp {
+        display: flex;
+        align-items: center;
+        font-size: 13px;
+
+
+        button {
+            width: 80%;
+            padding: 2%;
+            margin: 0;
+            font-size: 16px;
+        }
+    }
+
+    .welcome-bottom-post {
+        position: absolute;
+        z-index: 2;
+        transform: translate(50%, -0.5%);
+        right: 50%;
+
+
+    }
+
+    .welcome-bottom {
+        padding-top: 5%;
+        padding-bottom: 5%;
+
+    }
+
+    #about {
+        width: 70%;
+        display: flex;
+        gap: 60px;
+        flex-direction: column;
+        margin-top: 30%;
+    }
+
+    .menu-top {
+        width: 80%;
+    }
+
+    .mdd {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        box-shadow: none;
+    }
+
+    .mdd div {
+        width: 500px;
+        justify-content: start;
+        padding: 5%;
+    }
+
+    .menu-bottom p {
+        width: 80%;
+        text-align: center;
+    }
+
+    .all-cards {
+        width: 70%;
+        position: absolute;
+        z-index: 2;
+        transform: translate(50%, 46%);
+        right: 50%;
+
+    }
+
+    .all-cards .card-writ-img {
+        width: 100%;
+        display: flex;
+        flex-direction: column-reverse;
+
+
+    }
+
+    .card-writ {
+        width: 100%;
+    }
+
+    .card-img {
+        width: 100%;
+    }
+
+    #guestsay {
+        margin-top: 260%;
+
+        h1 {
+            width: 50%;
+            margin: 0 auto;
+        }
+    }
+
+    .swip5 {
+
+        margin-top: 40%;
+        img {
+            transform: translateY(-110%);
+        }
+    }
+
+    .swipwri5 {
+        p,
+        h4,
+        h6 {
+            width: 90%;
+        }
+
+    }
+    .iler5 i{
+        margin-top: 70%;
+    }
+
+    #blog {
+        padding-top: 5%;
+        
+    }
+    .blog-bottom{
+        width: 90%;
+    }
+
+    .instagram-top {
+        width: 20%;
+    }
+
+    .insta-gallery {
+        width: 100%;
+        height: 400vh;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .insta1,
+    .insta2,
+    .insta3,
+    .insta4 {
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+
+    }
+
+    .footconta {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .foot1,
+    .foot2,
+    .foot3,
+    .foot4 {
+        width: 100%;
+    }
+
+    .end4-email {
+        width: 100%;
+        height: 50px;
+        display: flex;
+        justify-content: space-between;
+        padding: 0% 2%;
+
+        i {
+            display: block;
+        }
+    }
+
+    .copyright {
+        width: 68%;
+        display: flex;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+}
+
+
+@media(max-width:576px) {
+    .container {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .welcome-bottom {
+        width: 100%;
+        padding: 7% 1%;
+    }
+
+    .welcome-inp {
+        input {
+            padding: 3% 5%;
+        }
+
+        select {
+            padding: 3% 5%;
+        }
+
+        button {
+            margin-top: 1%;
+        }
+
+    }
+
+    .welcome-bottom-post {
+        position: absolute;
+        z-index: 2;
+        transform: translate(50%, 0%);
+        right: 50%;
+
+    }
+
+    #about {
+        width: 100%;
+        display: flex;
+        gap: 60px;
+        flex-direction: column;
+        margin-top: 55%;
+    }
+
+    .menu-top {
+        width: 100%;
+
+        h3 {
+            font-size: 28px;
+            text-align: center;
+        }
+    }
+
+    .mdd {
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .menu-main {
+
+        width: 100%;
+    }
+
+    .all-cards {
+        width: 93%;
+    }
+
+
+    #guestsay {
+        margin-top: 360%;
+        h1{
+            width: 100%;
+            font-size: 26px;
+
+        }
+
+    }
+
+    .swip5 {
+        margin-bottom: 120%;
+        padding: 10% 0% 7% ;
+        margin-top: 25%;
+        img {
+            width: 100px;
+            height: 100px;
+            transform: translateY(-100%);
+
+        }
+    }
+
+    .swipwri5 {
+
+        p,
+        h4,
+        h6 {
+        padding: 10% 0% 7% ;
+            width: 90%;
+            font-size: 15px;
+        font-family: "Mulish", sans-serif;
+
+        }
+
+    }
+
+    .iler5 i {
+        margin-top: 0%;
+        width: 90%;
+        font-size: 10px;
+
+    }
+
+
+    #blog {
+        padding-top: 5%;
+    }
+
+    .instagram-top {
+        width: 30%;
+        margin: 7%;
+    }
+
+    .footconta {
+        width: 93%;
+    }
+
+    .copyright {
+        width: 90%;
+
+    }
+
+}
+
+
+@media(max-width:320px) {
+
+    .welcome-bottom {
+        width: 100%;
+        padding: 10%;
+    }
+
+    .welcome-inp {
+        input {
+            margin: 2% 6%;
+            padding: 6%;
+        }
+
+        select {
+            padding: 6%;
+            margin: 2% 6%;
+        }
+
+        button {
+
+            padding: 6%;
+            margin: 2%;
+        }
+    }
+
+    #about {
+        width: 100%;
+        display: flex;
+        gap: 60px;
+        flex-direction: column;
+        margin-top: 120%;
+    }
+
+    .menu-top {
+        width: 70%;
+
+    }
+
+    .mdd div {
+        width: 90%;
+    }
+
+    .card {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .menub {
+        width: 55%;
+        padding: 12px 0px;
+    }
+
+    #guestsay {
+        margin-top: 740%;
+
+        h1 {  
+            margin-bottom: 20%;
+        }
+
+    }
+
+
+    .swip5 {
+        img {
+            transform: translateY(-80%);
+
+        }
+    }
+
+    .swipwri5 {
+
+        p,
+        h4,
+        h6 {
+            padding: 10% 0;
+            width: 95%;
+            font-size: 16px;
+        }
+
+    }
+
+    .iler5 i {
+        margin-top: 10%;
+        width: 80%;
+        font-size: 9px;
+
+    }
+
+
+
+    #blog {
+        padding-top: 50%;
+    }
+
+    .instagram-top {
+        width: 50%;
+        margin: 10%;
+
+    }
+}
